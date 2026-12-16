@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "solocheats",
+  "version": "${version}",
+  "name": "Solo Cheats",
+  "description": "Singleplayer-only cheat commands. Type /cc in game.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.solocheats.SoloCheatsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
